@@ -1,4 +1,4 @@
-# AWS IoT Device Enrollment (by hand)
+# AWS IoT Device Enrollment
 
 How an ESP32 board gets an identity in AWS IoT Core, gets permission to publish, and connects.
 This is the manual version of what `infra/iot-input-device.yaml` does with CloudFormation. Follow
